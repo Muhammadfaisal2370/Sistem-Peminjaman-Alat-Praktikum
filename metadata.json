@@ -1,0 +1,6 @@
+{
+  "name": "SIMPEL-LAB",
+  "description": "Sistem Peminjaman Alat Praktikum Terpadu untuk manajemen sirkulasi inventaris laboratorium, jadwal praktikum, dan verifikasi pengembalian.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
